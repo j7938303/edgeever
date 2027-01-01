@@ -165,7 +165,7 @@ export function Popup({ initialClip }: { initialClip?: SavedClip }) {
     statusKind === "error" && (
       statusMessage === t("completePluginConfiguration")
       || statusMessage === t("instancePermissionRequired")
-      || statusMessage === t("authTokenInvalid")
+      || statusMessage === t("sessionExpiredSignInAgain")
     )
   );
 
@@ -199,7 +199,7 @@ export function Popup({ initialClip }: { initialClip?: SavedClip }) {
             className="h-7 w-full justify-center text-xs font-medium"
             onClick={() => void chrome.runtime.openOptionsPage()}
           >
-            {t("openSettingsToConnect")}
+            {t("openSettingsToSignIn")}
           </Button>
         </div>
       ) : null}

@@ -82,7 +82,7 @@ export const BASE_CLOUD_PLANS: Record<CloudPlanCode, CloudPlanSnapshot> = {
       allowExternalObjectStorage: false,
     },
     rateLimits: {
-      apiDailyRequests: 5_000,
+      apiDailyRequests: 1_000,
       mcpDailyRequests: 30,
     },
     includesProSuite: false,

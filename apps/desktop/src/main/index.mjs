@@ -169,7 +169,6 @@ const windowsController = createMainWindowsController({
   app,
   BrowserWindow,
   Menu,
-  nativeTheme,
   ipcMain,
   dialog,
   shell,
@@ -522,15 +521,6 @@ const startApplication = async () => {
     rename,
     unlink,
     getWindows: () => [windowsController.getMainWindow(), ...windowsController.noteWindows.windows()].filter(Boolean),
-    // Windows uses a hidden titleBarOverlay, so Alt+0 opens the app menu as a popup.
-    onPopupMenuBar: process.platform === "win32"
-      ? (targetWindow) => {
-          const menu = Menu.getApplicationMenu();
-          if (!menu || targetWindow.isDestroyed?.()) return false;
-          menu.popup({ window: targetWindow, x: 12, y: 36 });
-          return true;
-        }
-      : null,
   });
   try {
     await menuBarPreferences.load();

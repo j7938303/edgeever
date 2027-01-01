@@ -32,9 +32,6 @@
   "readingAndSaving": {
     "message": "Reading and saving the webpage…"
   },
-  "readingAndCopying": {
-    "message": "Reading and copying Markdown…"
-  },
   "completePluginConfiguration": {
     "message": "Please complete the extension setup"
   },
@@ -839,15 +836,6 @@
   "regionReselect": {
     "message": "Reselect"
   },
-  "regionCopyMarkdown": {
-    "message": "Copy Markdown"
-  },
-  "regionMarkdownCopied": {
-    "message": "Copied Markdown."
-  },
-  "regionCopyFailed": {
-    "message": "Copy failed. Check the browser clipboard permission."
-  },
   "regionSave": {
     "message": "Save to EdgeEver"
   },
@@ -907,26 +895,65 @@
   "connectionTitle": {
     "message": "Connection"
   },
-  "useSelfHosted": {
+  "connectionModeCloud": {
+    "message": "EdgeEver"
+  },
+  "connectionModeSelfHosted": {
     "message": "Self-hosted"
   },
-  "getApiToken": {
-    "message": "Get API token"
+  "connectionModeActive": {
+    "message": "Active"
+  },
+  "quickSignInDescription": {
+    "message": "Sign in with your EdgeEver account to connect automatically — no API token required."
+  },
+  "selfHostedDescription": {
+    "message": "Connect to your own EdgeEver instance using its URL and an API token."
+  },
+  "switchToCloudHint": {
+    "message": "Currently connected to a self-hosted instance. Signing in to EdgeEver will replace it."
+  },
+  "switchToSelfHostedHint": {
+    "message": "Currently connected to EdgeEver. Saving these settings will switch to your self-hosted instance."
+  },
+  "switchAndSave": {
+    "message": "Save & switch"
   },
   "disconnectInstance": {
     "message": "Disconnect"
   },
   "instanceDisconnected": {
-    "message": "Disconnected from instance."
+    "message": "Disconnected from self-hosted instance."
   },
   "preferencesTitle": {
     "message": "Clipping preferences"
   },
-  "openSettingsToConnect": {
-    "message": "Open settings to connect"
+  "continueWithGoogle": {
+    "message": "Continue with Google"
   },
-  "authTokenInvalid": {
-    "message": "Authentication failed or API token is invalid. Open settings to update it."
+  "continueWithApple": {
+    "message": "Continue with Apple"
+  },
+  "continueWithGitHub": {
+    "message": "Continue with GitHub"
+  },
+  "quickSignInFailed": {
+    "message": "Sign-in did not complete. Please try again."
+  },
+  "cloudConnected": {
+    "message": "Connected to EdgeEver"
+  },
+  "disconnectCloud": {
+    "message": "Sign out"
+  },
+  "cloudDisconnected": {
+    "message": "Signed out of EdgeEver."
+  },
+  "openSettingsToSignIn": {
+    "message": "Open settings to sign in"
+  },
+  "sessionExpiredSignInAgain": {
+    "message": "Session expired. Open settings to sign in again."
   },
   "workspaceSuspendedError": {
     "message": "Workspace is paused. Check your EdgeEver account status."
